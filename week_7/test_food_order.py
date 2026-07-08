@@ -13,7 +13,7 @@ def test_order4():
     assert food_order(5, 2) == 10
 
 def test_invalid_price():
-    assert food_order(-10, 2) == "invalid price"
+    assert food_order(0, 2) == "invalid price"
 
 def test_invalid_quantity():
-    assert food_order(10, -2) == "invalid quantity"
+    assert food_order(1, -2) == "invalid quantity"
